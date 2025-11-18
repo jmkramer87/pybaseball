@@ -209,3 +209,4 @@ This package was inspired by Bill Petti's excellent R package [baseballr](https:
 The Lahman data comes from [Sean Lahman's baseball database](http://www.seanlahman.com/baseball-archive/statistics/).
 
 All other data comes from FanGraphs, Baseball Reference, the Chadwick Bureau, Retrosheet, and Baseball Savant.
+Setup for module 5 practice
